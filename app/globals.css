@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@theme {
+  --color-bg: #101726;
+  --color-surface: #151e31;
+  --color-ink: #e9edf5;
+  --color-muted: #9aa6bd;
+  --color-line: #2a3550;
+  --color-accent: #f0b450;
+  --font-sans: "Instrument Sans Variable", sans-serif;
+  --font-display: "Bricolage Grotesque Variable", sans-serif;
+}
+:root { color-scheme: dark; }
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body { background: var(--color-bg); color: var(--color-ink); font-family: var(--font-sans); line-height: 1.65; }
+  h1, h2, h3 { font-family: var(--font-display); line-height: 1.1; letter-spacing: -0.02em; }
+  a { text-underline-offset: 4px; transition: color .2s, background-color .2s, border-color .2s; }
+  a:hover { color: var(--color-accent); }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 4px; }
+}
+
+.hero-grid-mask {
+  -webkit-mask-image: radial-gradient(ellipse 90% 82% at 50% 40%, #000 32%, transparent 100%);
+  mask-image: radial-gradient(ellipse 90% 82% at 50% 40%, #000 32%, transparent 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
