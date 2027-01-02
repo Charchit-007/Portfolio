@@ -48,6 +48,9 @@ export const metadata: Metadata = {
     follow: true,
     googleBot: { index: true, follow: true },
   },
+  verification: {
+    google: "_U_GiECHIeHavpiHActNjFNIUxM5gVEG6oJcwIyVTkw",
+  },
 };
 
 const jsonLd = {
