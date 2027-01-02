@@ -14,7 +14,7 @@ const NAV_ITEMS: PillNavItem[] = [
 ];
 
 const SECTION_IDS = ['about', 'work', 'experience', 'skills', 'contact'];
-const NAME_COLORS = ['#f0b450', '#f7dca0', '#7fb2ff', '#f0b450'];
+const NAME_COLORS = ['#E85A4F', '#E9807A', '#8E8D8A', '#E85A4F'];
 
 export default function Header() {
   const [activeHref, setActiveHref] = useState('#main');
@@ -152,10 +152,10 @@ export default function Header() {
             onItemClick={(item, _idx, event) => {
               if (item.href) scrollToHref(item.href, event);
             }}
-            theme="dark"
-            highlightColor="#f0b450"
-            highlightTextColor="#101726"
-            textColor="#e9edf5"
+            theme="light"
+            highlightColor="#E85A4F"
+            highlightTextColor="#FAF9F5"
+            textColor="#2B2A27"
             itemStyle="plain"
             hoverEffect="glide"
             indicator="dot"

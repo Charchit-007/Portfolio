@@ -46,7 +46,7 @@ export default function Home() {
         <div className="relative flex min-h-[calc(100svh-4.35rem)] items-center">
           <div className="hero-grid-mask pointer-events-none absolute inset-0 overflow-hidden">
             <LineSpiral
-              colors={["#fff4e6", "#ffb057", "#ff5a1f"]}
+              colors={["#E85A4F", "#E9807A", "#8E8D8A"]}
               lines={3}
               layers={3}
               twist={1}
@@ -63,14 +63,14 @@ export default function Home() {
               warp={0.5}
               depth={1}
               blur={0.35}
-              brightness={0.2}
+              brightness={0.6}
               grain={0}
               fade={0}
               variation={0}
-              opacity={1}
+              opacity={0.75}
               intro
               mouseStrength={1}
-              lightMode={false}
+              lightMode={true}
             />
           </div>
 
@@ -86,7 +86,7 @@ export default function Home() {
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <a
                 href="#work"
-                className="inline-flex items-center gap-2 bg-accent px-5 py-3 text-sm font-semibold text-bg transition-colors duration-200 hover:bg-[#f5c46b] hover:text-bg"
+                className="inline-flex items-center gap-2 bg-accent px-5 py-3 text-sm font-semibold text-[#FAF9F5] transition-colors duration-200 hover:bg-[#E9807A] hover:text-[#FAF9F5]"
               >
                 View projects
               </a>

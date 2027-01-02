@@ -10,7 +10,7 @@ type SpotlightCardProps = {
 export default function SpotlightCard({
   children,
   className = "",
-  spotlightColor = "rgba(240, 180, 80, 0.11)",
+  spotlightColor = "rgba(232, 90, 79, 0.08)",
 }: SpotlightCardProps) {
   const ref = useRef<HTMLDivElement>(null);
   const glowRef = useRef<HTMLDivElement>(null);
@@ -36,7 +36,7 @@ export default function SpotlightCard({
       onMouseLeave={() => setOpacity("0")}
       onFocus={() => setOpacity("1")}
       onBlur={() => setOpacity("0")}
-      className={`relative overflow-hidden border border-line bg-surface/60 transition-colors duration-300 hover:border-accent/45 ${className}`}
+      className={`relative overflow-hidden border border-line bg-surface/80 transition-colors duration-300 hover:border-accent/45 ${className}`}
     >
       <div
         ref={glowRef}

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="14" fill="#101726" />
-  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#2a3550" stroke-width="2" />
+  <rect width="64" height="64" rx="14" fill="#EAE7DC" />
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#D8C3A5" stroke-width="2" />
   <text
     x="50%"
     y="53%"
@@ -10,6 +10,6 @@
     font-size="28"
     font-weight="700"
     letter-spacing="-1"
-    fill="#f0b450"
+    fill="#E85A4F"
   >CS</text>
 </svg>

@@ -153,10 +153,10 @@ export default function ProjectsSection() {
               onItemClick={(item, _idx, event) => {
                 if (item.href) jumpTo(item.href, event);
               }}
-              theme="dark"
-              highlightColor="#f0b450"
-              highlightTextColor="#101726"
-              textColor="#e9edf5"
+              theme="light"
+              highlightColor="#E85A4F"
+              highlightTextColor="#FAF9F5"
+              textColor="#2B2A27"
               itemStyle="plain"
               hoverEffect="glide"
               indicator="dot"
@@ -196,7 +196,7 @@ export default function ProjectsSection() {
                         <a
                           href={p.live}
                           {...extProps}
-                          className="inline-flex items-center gap-1.5 border border-accent/60 bg-accent/10 px-3.5 py-2 text-sm font-medium text-accent transition-colors hover:bg-accent hover:text-bg"
+                          className="inline-flex items-center gap-1.5 border border-accent/60 bg-accent/10 px-3.5 py-2 text-sm font-medium text-accent transition-colors hover:bg-accent hover:text-[#FAF9F5]"
                         >
                           Visit live site
                           <ArrowUpRight size={15} aria-hidden />
